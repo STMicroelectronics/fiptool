@@ -1,0 +1,8 @@
+name: "fiptool"
+description: "Firmware Image Package (FIP) tool derived from TF-A, built for the host."
+third_party {
+  homepage: "https://www.st.com/"
+  version: "v6.2.1"
+  last_upgrade_date { year: 2026 month: 6 day: 15 }
+  license_type: NOTICE
+}
